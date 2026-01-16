@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Price Predictor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>House Price Predictor</h1>
+            <p>Enter housing details to get an estimated price.</p>
+        </header>
+
+        <main>
+            <form id="prediction-form">
+                <div class="form-group">
+                    <label for="MedInc">Median Income (in $10k)</label>
+                    <input type="number" id="MedInc" step="0.01" required placeholder="e.g. 3.5">
+                </div>
+                
+                <div class="form-group">
+                    <label for="HouseAge">House Age (years)</label>
+                    <input type="number" id="HouseAge" step="1" required placeholder="e.g. 25">
+                </div>
+
+                <div class="form-group">
+                    <label for="AveRooms">Ave Rooms</label>
+                    <input type="number" id="AveRooms" step="0.01" required placeholder="e.g. 5.2">
+                </div>
+
+                <div class="form-group">
+                    <label for="AveBedrms">Ave Bedrooms</label>
+                    <input type="number" id="AveBedrms" step="0.01" required placeholder="e.g. 1.1">
+                </div>
+
+                <div class="form-group">
+                    <label for="Population">Population</label>
+                    <input type="number" id="Population" step="1" required placeholder="e.g. 1200">
+                </div>
+
+                <div class="form-group">
+                    <label for="AveOccup">Ave Occupancy</label>
+                    <input type="number" id="AveOccup" step="0.01" required placeholder="e.g. 2.5">
+                </div>
+
+                <div class="form-group">
+                    <label for="Latitude">Latitude</label>
+                    <input type="number" id="Latitude" step="0.01" required placeholder="e.g. 34.05">
+                </div>
+
+                <div class="form-group">
+                    <label for="Longitude">Longitude</label>
+                    <input type="number" id="Longitude" step="0.01" required placeholder="e.g. -118.25">
+                </div>
+
+                <button type="submit">Predict Price</button>
+            </form>
+
+            <div id="result" class="hidden">
+                <h2>Estimated Price: <span id="price-value"></span></h2>
+            </div>
+        </main>
+    </div>
+    <div id="toast-container"></div>
+    <script src="app.js"></script>
+</body>
+</html>
